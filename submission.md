@@ -1,9 +1,9 @@
 # PHIẾU NỘP BÀI – HACKATHON 01
 
 - **Mã đề:** 10
-- **Họ và tên:** *(điền họ tên của bạn trước khi push)*
-- **Lớp:** *(điền tên lớp của bạn trước khi push)*
-- **Link repository GitHub:** *(điền link repo `[Tên Lớp]_AIDD_Hackathon01` của bạn)*
+- **Họ và tên:** Nguyễn Thế Kiên
+- **Lớp:** HN-KS24-CNTT03
+- **Link repository GitHub:** https://github.com/NgTheKien/HN-KS24-CNTT03_AIDD_Hackathon01
 - **Hệ điều hành:** macOS
 - **Phiên bản Java, Node.js:** Java 17.0.12 (Oracle JDK 17), Node.js v26.4.0
 
